@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-deweb/
+.env
+.env.*
+!.env.example
+*.log
+.vercel
+.DS_Store
+# private build-system material must never live in this repo
+hackathon/
+Brain/
+.agents/
+.data/
+

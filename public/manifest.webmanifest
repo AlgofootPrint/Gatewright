@@ -1,0 +1,14 @@
+{
+  "name": "Gatewright",
+  "short_name": "Gatewright",
+  "description": "Compile business rules into TapeOut circuits on X Layer.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2EEE4",
+  "theme_color": "#14130F",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

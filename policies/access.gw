@@ -1,0 +1,10 @@
+# Who may trade what. Sanctions always win.
+input  kyc_passed     "Identity verified"
+input  sanctioned     "Address on a sanctions list"
+input  region_ok      "Jurisdiction is served"
+input  accredited     "Accredited investor"
+input  quiz_passed    "Passed the risk quiz"
+
+output spot        = kyc_passed and region_ok and not sanctioned
+output derivatives = kyc_passed and region_ok and not sanctioned and (accredited or quiz_passed)
+output freeze      = sanctioned

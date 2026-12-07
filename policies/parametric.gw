@@ -1,0 +1,9 @@
+# Pays out when 2 of 3 weather feeds agree the season failed.
+input  policy_active    "Premium paid, inside cover period"
+input  feed_a_drought   "Feed A: rainfall below trigger"
+input  feed_b_drought   "Feed B: rainfall below trigger"
+input  feed_c_drought   "Feed C: rainfall below trigger"
+input  already_paid     "Payout already made this season"
+
+output payout   = policy_active and not already_paid and (feed_a_drought and feed_b_drought or feed_a_drought and feed_c_drought or feed_b_drought and feed_c_drought)
+output disputed = policy_active and (feed_a_drought xor feed_b_drought xor feed_c_drought) and not (feed_a_drought and feed_b_drought and feed_c_drought)

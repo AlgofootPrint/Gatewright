@@ -1,0 +1,36 @@
+{
+  "name": "gatewright",
+  "version": "0.1.0",
+  "description": "Compile business rules into minimised TapeOut circuits on X Layer, tape them out, and prove them on-chain.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check": "tsc --noEmit",
+    "build:deweb": "vite build --mode deweb",
+    "verify:live": "tsx scripts/verify-live.ts",
+    "tapeout": "tsx scripts/tapeout.ts",
+    "publish:deweb": "tsx scripts/publish-deweb.ts",
+    "simulate:tapeout": "tsx scripts/simulate-tapeout.ts",
+    "prove": "tsx scripts/prove-circuit.ts"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "jspdf": "^3.0.4",
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@taperelay/client": "^0.1.0-test.132",
+    "@types/node": "^22.20.7",
+    "sharp": "^0.35.6",
+    "solc": "^0.8.24",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^3.2.7"
+  },
+  "private": true
+}

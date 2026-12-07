@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F2EEE4"/>
+  <g stroke="#14130F" stroke-opacity=".07">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/>
+  </g>
+  <g transform="translate(90 90) scale(1.6)">
+    <rect width="64" height="64" rx="14" fill="#14130F"/>
+    <path d="M13 14h17a18 18 0 0 1 0 36H13z" fill="#F2EEE4"/>
+  <circle cx="53" cy="32" r="4.6" fill="none" stroke="#E4472B" stroke-width="3.6"/>
+  <path d="M13 21h6M13 26.5h3.5M13 32h8.5M13 37.5h3.5M13 43h6" stroke="#14130F" stroke-width="2.4"/>
+  </g>
+  <text x="90" y="330" font-family="Georgia, serif" font-size="92" fill="#14130F">Write the rule.</text>
+  <text x="90" y="430" font-family="Georgia, serif" font-size="92" font-style="italic" fill="#E4472B">Ship it as silicon.</text>
+  <text x="90" y="530" font-family="monospace" font-size="28" fill="#5E5A50">GATEWRIGHT · policy → TapeOut circuit on X Layer</text>
+</svg>

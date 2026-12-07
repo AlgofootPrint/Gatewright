@@ -1,0 +1,10 @@
+# Treasury spend guard: who may move funds, and when a human must look.
+input  within_budget     "Spend fits this month's budget line"
+input  over_limit        "Amount is above the single-payment limit"
+input  cfo_signed        "CFO co-signed"
+input  ceo_signed        "CEO co-signed"
+input  vendor_listed     "Recipient is on the vendor allowlist"
+input  cooldown_passed   "24h since the last large payment"
+
+output approve  = within_budget and vendor_listed and (not over_limit or (cfo_signed and ceo_signed and cooldown_passed))
+output escalate = over_limit and not (cfo_signed and ceo_signed) or not vendor_listed

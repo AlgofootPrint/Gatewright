@@ -1,0 +1,9 @@
+# Refund desk: approve the easy cases instantly, route the rest.
+input  delivered        "Carrier confirmed delivery"
+input  within_window    "Request is within 30 days"
+input  item_returned    "Return scan received"
+input  high_value       "Order above the review threshold"
+input  repeat_refunder  "3+ refunds in 90 days"
+
+output auto_refund   = within_window and (not delivered or item_returned) and not high_value and not repeat_refunder
+output manual_review = within_window and (high_value or repeat_refunder)
