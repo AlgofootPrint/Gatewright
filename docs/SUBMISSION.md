@@ -5,7 +5,7 @@
 **One-liner:** Write a business rule in plain words. Gatewright compiles it into the smallest TapeOut circuit it can find, checks it against every possible input, tapes it out on X Layer from your wallet, and lets anyone prove a live circuit with `eval()`.
 
 **Access link:** https://13-2-12.tapekit.org/
-**Repository:** <REPO_URL>
+**Repository:** https://github.com/algofootprint/Gatewright
 **Demo video:** <VIDEO_URL>
 **Processor contract address:** `0x10Af08Dc3A03076D6E58054392c357bA22873C24` (TapeOut CPU #12, X Layer mainnet)
 **Circuit ID:** `12` (`12.2.12.tape`). This is the treasury spend guard: 10 NAND gates, 6 inputs, 2 outputs, and its `eval()` matches the rule on 64/64 inputs.
