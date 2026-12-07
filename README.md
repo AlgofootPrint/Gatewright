@@ -154,3 +154,6 @@ MIT. See [LICENSE](LICENSE).
 * App: **https://13-2-12.tapekit.org/** (served from X Layer by the tape:// gateway; every byte is stored in SiteRegistry under circuit #13's container `0x833849666DdA3d2796c4000cC88FbAcFc276754d`).
 * Second circuit, the **refund auto-approval** template: circuit **#13** on CPU 12 (processor `0x10Af08Dc3A03076D6E58054392c357bA22873C24`), 12 NAND gates, live `eval()` matches the rule on 32/32 inputs. Tape-out tx `0x4a15511d06219332dec0cc7e210fd4757f83f96fd71f027fd6bc5c41a4a138a1`.
 * Name `13.2.12.tape` activated through DomainBinding, tx `0x27a194ce9bfd2482ff1e6f07afbca8585c981e782af40d05591d2eedb05cd8e7`.
+
+### Web version and waitlist
+* **https://getgatewright.vercel.app** serves the same app plus the early-access waitlist (`/waitlist.html`), which DeWEB cannot host because sign-ups need a server. Waitlist buttons in the DeWEB app link here, and "Open the app" on the waitlist links back to DeWEB.

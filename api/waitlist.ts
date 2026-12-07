@@ -2,7 +2,7 @@
 // Stores sign-ups in Upstash Redis via its REST API (connect "Upstash for Redis" from the Vercel Marketplace,
 // which sets KV_REST_API_URL / KV_REST_API_TOKEN, or set UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN).
 // Emails are never returned by this endpoint. Without storage configured it answers 503 instead of pretending.
-import { validateSignup } from '../src/core/waitlist'
+import { validateSignup } from '../src/core/waitlist.js'
 
 const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL
 const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN
